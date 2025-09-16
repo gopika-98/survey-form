@@ -7,6 +7,10 @@
     background-position: center;
 }
 
+body{
+    overflow-x: auto;
+}
+
 h1{
     color:rgb(204, 197, 197);
     text-align: center;
@@ -23,8 +27,7 @@ p{
 .container{
     background-color: rgb(101, 154, 206);
     margin: 10px auto;
-    max-width: 700px;
-    width: 90%;
+    max-width: 600px;
     padding: 20px ;
     box-sizing: border-box;
 
